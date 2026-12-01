@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/HomeFragment"
+    android:id="@+id/nav_graph">
+
+    <fragment
+        android:id="@+id/HomeFragment"
+        android:name="com.example.latihanbookmarkapp.HomeFragment"
+        />
+
+    <fragment
+        android:id="@+id/Job"
+        android:name="com.example.latihanbookmarkapp.FavoritesFragment"/>
+
+</navigation>
